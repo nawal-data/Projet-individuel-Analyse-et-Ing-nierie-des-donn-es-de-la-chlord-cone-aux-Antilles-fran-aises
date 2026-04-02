@@ -8,12 +8,19 @@ Objectif :
 
 
 Contenu du dossier :
+
 •	Notebook/
+
 o	Projet_Chlordecone_Analyse_Parcelles_Martinique_Nawal_El_Hamdaoui.ipynb
+
 •	Synthèse finale/
+
 o	Rapport_Chlordecone_Nawal_El_Hamdaoui.pdf
+
 •	Data/
+
 o	BaseCLD2026.csv
+
 Technologies utilisées
 •	Python
 •	Pandas, NumPy
